@@ -65,7 +65,7 @@ models:
     versions: 
       - v: 1
         # Matches what's above -- nothing more needed
-        deprecation_date: 2030-01-01
+        deprecation_date: 2026-11-30
         # Matches what's above -- nothing more needed
     
       - v: 2
