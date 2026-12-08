@@ -1,0 +1,2 @@
+select *
+from {{ ref("finance", "dim_customers") }}

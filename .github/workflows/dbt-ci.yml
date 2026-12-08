@@ -55,6 +55,7 @@ jobs:
           mkdir -p state1
           cp target/manifest.json state1/manifest.json
           git checkout -
+          dbt deps
 
       # ---- Clone incrementals first (so is_incremental() is true) ----
       - name: Clone impacted incremental models into PR schema

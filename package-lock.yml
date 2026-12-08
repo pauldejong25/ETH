@@ -1,8 +1,9 @@
 packages:
+  - local: packages/finance
   - package: dbt-labs/codegen
     version: 0.14.0
   - package: dbt-labs/dbt_utils
     version: 1.3.3
   - package: dbt-labs/audit_helper
     version: 0.12.2
-sha1_hash: 8cdb26630634a3c1d34fd742df0c4decdeaea4d0
+sha1_hash: 47225abb4455823ec1ae80024397b43716058d4b

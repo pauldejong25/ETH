@@ -30,7 +30,6 @@ case
 end as transaction_category
 from {{ ref('stg_transactions')}} t
 left join token_transfer_aggs tt
--- left join {{ ref('stg_token_transfer_aggs') }} tt
 on t.hash = tt.transaction_hash
 
 {% if is_incremental() %}
